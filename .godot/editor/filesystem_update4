@@ -1,2 +1,9 @@
 res://default_env.tres
+res://scenes/GreenShip.tscn
+res://scenes/MeteorPlatform.tscn
+res://scenes/Level2.tscn
+res://scenes/ObjectiveArea.gd
+res://scenes/MainLevel.gd
+res://scenes/Level2.gd
 res://scenes/MainLevel.tscn
+res://scenes/StonePlatform.tscn

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cdoksexcakmop"]
 
 [ext_resource type="PackedScene" uid="uid://y5a4e3ajuy2r" path="res://scenes/StonePlatform.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bxw1m4oi6gxih" path="res://scenes/MainLevel.gd" id="1_ykko5"]
 [ext_resource type="PackedScene" uid="uid://datfp8kxjrjg" path="res://scenes/BlueShip.tscn" id="2"]
 [ext_resource type="Script" uid="uid://bsuv2svmaqypq" path="res://scenes/PlatformBlue.gd" id="3"]
 [ext_resource type="Script" uid="uid://x2rdmjyr1ttw" path="res://scenes/ObjectiveArea.gd" id="4"]
@@ -9,6 +10,7 @@
 size = Vector2(138.75, 79)
 
 [node name="MainLevel" type="Node" unique_id=832108525]
+script = ExtResource("1_ykko5")
 
 [node name="PlatformBlue" type="Node2D" parent="." unique_id=1028510209]
 position = Vector2(35, 565)

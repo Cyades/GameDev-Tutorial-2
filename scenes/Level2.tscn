@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bubbyvfgdow4i"]
+
+[ext_resource type="Script" uid="uid://k3hob54qie72" path="res://scenes/Level2.gd" id="1_qe5b6"]
+[ext_resource type="Script" uid="uid://bsuv2svmaqypq" path="res://scenes/PlatformBlue.gd" id="1_sp0w3"]
+[ext_resource type="PackedScene" uid="uid://drbe0g2hgehbr" path="res://scenes/MeteorPlatform.tscn" id="2_sp0w3"]
+[ext_resource type="PackedScene" uid="uid://3x1t2u3gluum" path="res://scenes/GreenShip.tscn" id="4_qe5b6"]
+[ext_resource type="Script" uid="uid://x2rdmjyr1ttw" path="res://scenes/ObjectiveArea.gd" id="4_qwp14"]
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(138.75, 79)
+
+[node name="Level2" type="Node" unique_id=832108525]
+script = ExtResource("1_qe5b6")
+
+[node name="PlatformBlue" type="Node2D" parent="." unique_id=1028510209]
+position = Vector2(35, 565)
+script = ExtResource("1_sp0w3")
+
+[node name="MeteorPlatform" parent="PlatformBlue" unique_id=2056832556 instance=ExtResource("2_sp0w3")]
+
+[node name="MeteorPlatform2" parent="PlatformBlue" unique_id=1357879879 instance=ExtResource("2_sp0w3")]
+position = Vector2(72, 1)
+
+[node name="ObjectiveArea" type="Area2D" parent="." unique_id=779178061]
+script = ExtResource("4_qwp14")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ObjectiveArea" unique_id=670694693]
+position = Vector2(1082, 39)
+shape = SubResource("1")
+
+[node name="GreenShip" parent="." unique_id=2120359821 instance=ExtResource("4_qe5b6")]
+position = Vector2(71, 491)
+
+[connection signal="body_entered" from="ObjectiveArea" to="ObjectiveArea" method="_on_ObjectiveArea_body_entered"]
