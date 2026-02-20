@@ -5,9 +5,10 @@
 [ext_resource type="PackedScene" uid="uid://drbe0g2hgehbr" path="res://scenes/MeteorPlatform.tscn" id="2_sp0w3"]
 [ext_resource type="PackedScene" uid="uid://3x1t2u3gluum" path="res://scenes/GreenShip.tscn" id="4_qe5b6"]
 [ext_resource type="Script" uid="uid://x2rdmjyr1ttw" path="res://scenes/ObjectiveArea.gd" id="4_qwp14"]
+[ext_resource type="Texture2D" uid="uid://cbwgix0inp3tk" path="res://assets/snow.png" id="5_4p0dt"]
 
 [sub_resource type="RectangleShape2D" id="1"]
-size = Vector2(138.75, 79)
+size = Vector2(138.75, 103.5)
 
 [node name="Level2" type="Node" unique_id=832108525]
 script = ExtResource("1_qe5b6")
@@ -21,12 +22,94 @@ script = ExtResource("1_sp0w3")
 [node name="MeteorPlatform2" parent="PlatformBlue" unique_id=1357879879 instance=ExtResource("2_sp0w3")]
 position = Vector2(72, 1)
 
+[node name="MeteorPlatform3" parent="PlatformBlue" unique_id=277925888 instance=ExtResource("2_sp0w3")]
+position = Vector2(147, -71)
+
+[node name="MeteorPlatform4" parent="PlatformBlue" unique_id=925303636 instance=ExtResource("2_sp0w3")]
+position = Vector2(147, -142)
+
+[node name="MeteorPlatform5" parent="PlatformBlue" unique_id=1620957346 instance=ExtResource("2_sp0w3")]
+position = Vector2(147, -211)
+
+[node name="MeteorPlatform6" parent="PlatformBlue" unique_id=761491741 instance=ExtResource("2_sp0w3")]
+position = Vector2(147, -282)
+
+[node name="MeteorPlatform7" parent="PlatformBlue" unique_id=1935025054 instance=ExtResource("2_sp0w3")]
+position = Vector2(147, -353)
+
+[node name="MeteorPlatform8" parent="PlatformBlue" unique_id=48569835 instance=ExtResource("2_sp0w3")]
+position = Vector2(430, -418)
+
+[node name="MeteorPlatform9" parent="PlatformBlue" unique_id=311438137 instance=ExtResource("2_sp0w3")]
+position = Vector2(430, -488)
+
+[node name="MeteorPlatform10" parent="PlatformBlue" unique_id=310888535 instance=ExtResource("2_sp0w3")]
+position = Vector2(430, -558)
+
+[node name="MeteorPlatform11" parent="PlatformBlue" unique_id=1950689815 instance=ExtResource("2_sp0w3")]
+position = Vector2(432, -346)
+
+[node name="MeteorPlatform12" parent="PlatformBlue" unique_id=2064623419 instance=ExtResource("2_sp0w3")]
+position = Vector2(1010, -428)
+
+[node name="MeteorPlatform13" parent="PlatformBlue" unique_id=563475499 instance=ExtResource("2_sp0w3")]
+position = Vector2(1080, -427)
+
+[node name="MeteorPlatform14" parent="PlatformBlue" unique_id=539864867 instance=ExtResource("2_sp0w3")]
+position = Vector2(432, -271)
+
+[node name="MeteorPlatform15" parent="PlatformBlue" unique_id=709350152 instance=ExtResource("2_sp0w3")]
+position = Vector2(430, -201)
+
+[node name="MeteorPlatform16" parent="PlatformBlue" unique_id=1692578145 instance=ExtResource("2_sp0w3")]
+position = Vector2(935, -427)
+
+[node name="MeteorPlatform17" parent="PlatformBlue" unique_id=798218369 instance=ExtResource("2_sp0w3")]
+position = Vector2(863, -427)
+
+[node name="MeteorPlatform18" parent="PlatformBlue" unique_id=1571882890 instance=ExtResource("2_sp0w3")]
+position = Vector2(790, -429)
+
+[node name="MeteorPlatform19" parent="PlatformBlue" unique_id=1050183833 instance=ExtResource("2_sp0w3")]
+position = Vector2(716, -431)
+
+[node name="MeteorPlatform20" parent="PlatformBlue" unique_id=826337131 instance=ExtResource("2_sp0w3")]
+position = Vector2(718, -356)
+
+[node name="MeteorPlatform21" parent="PlatformBlue" unique_id=105399924 instance=ExtResource("2_sp0w3")]
+position = Vector2(649, -125)
+
+[node name="MeteorPlatform22" parent="PlatformBlue" unique_id=1063795010 instance=ExtResource("2_sp0w3")]
+position = Vector2(574, -126)
+
+[node name="MeteorPlatform23" parent="PlatformBlue" unique_id=960854894 instance=ExtResource("2_sp0w3")]
+position = Vector2(430, -125)
+
+[node name="MeteorPlatform24" parent="PlatformBlue" unique_id=2029881713 instance=ExtResource("2_sp0w3")]
+position = Vector2(724, -126)
+
+[node name="MeteorPlatform25" parent="PlatformBlue" unique_id=642104556 instance=ExtResource("2_sp0w3")]
+position = Vector2(502, -125)
+
+[node name="MeteorPlatform26" parent="PlatformBlue" unique_id=248865506 instance=ExtResource("2_sp0w3")]
+position = Vector2(787, -126)
+
+[node name="MeteorPlatform27" parent="PlatformBlue" unique_id=1667381103 instance=ExtResource("2_sp0w3")]
+position = Vector2(146, -1)
+
+[node name="MeteorPlatform28" parent="PlatformBlue" unique_id=928871277 instance=ExtResource("2_sp0w3")]
+position = Vector2(858, -130)
+
 [node name="ObjectiveArea" type="Area2D" parent="." unique_id=779178061]
 script = ExtResource("4_qwp14")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ObjectiveArea" unique_id=670694693]
-position = Vector2(1082, 39)
+position = Vector2(1082, 50)
 shape = SubResource("1")
+
+[node name="Sprite2D" type="Sprite2D" parent="ObjectiveArea" unique_id=1982468552]
+position = Vector2(1082, 50)
+texture = ExtResource("5_4p0dt")
 
 [node name="GreenShip" parent="." unique_id=2120359821 instance=ExtResource("4_qe5b6")]
 position = Vector2(71, 491)

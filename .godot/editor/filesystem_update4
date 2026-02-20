@@ -7,3 +7,7 @@ res://scenes/MainLevel.gd
 res://scenes/Level2.gd
 res://scenes/MainLevel.tscn
 res://scenes/StonePlatform.tscn
+res://scenes/GreenShip.gd
+res://scenes/BlueShip.tscn
+res://scenes/PlatformBlue.gd
+res://scenes/BlueShip.gd

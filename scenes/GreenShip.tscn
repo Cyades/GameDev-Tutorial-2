@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://3x1t2u3gluum"]
 
 [ext_resource type="Texture2D" uid="uid://3ruxfsvp87ub" path="res://assets/playerShip1_green.png" id="1_tfqwb"]
+[ext_resource type="Script" uid="uid://uajdkac131gm" path="res://scenes/GreenShip.gd" id="1_xgtht"]
 
 [sub_resource type="RectangleShape2D" id="1"]
 size = Vector2(100.011, 77.4256)
 
 [node name="GreenShip" type="RigidBody2D" unique_id=2120359821]
+gravity_scale = 0.0
+script = ExtResource("1_xgtht")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=113258549]
 texture = ExtResource("1_tfqwb")
